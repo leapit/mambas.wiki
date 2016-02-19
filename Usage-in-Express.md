@@ -16,14 +16,9 @@
 
 `npm install`
 
-## Copy analysis to example folder
-
-`cp -r ./some-path/analysis ./example/analysis`
-
 ## Install npm for analysis
 
-`cd ./analysis`
-`npm install`
+`npm install @leapit/analysis`
 
 
 ## Add code in app.js (about line 26)
@@ -44,6 +39,7 @@ var opts = {
 app.use(analysis(opts));
 
 ```
+download lasted ip data from [http://dev.maxmind.com/geoip/geoip2/geolite2/](http://dev.maxmind.com/geoip/geoip2/geolite2/)
 
 ## Record analysis in routes(e.g. ./routes/index.js)
 ```
